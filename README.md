@@ -5,11 +5,11 @@ Medan, Indonesia · Information Systems graduate, Universitas Riau (GPA 3.73/4.0
 
 I build web applications and backend/API services with PHP/Laravel and Java/Spring Boot, including payment gateway integration. I document my work (SRS, user guides, README), test my own code, and collaborate through Git. **Available to join immediately.**
 
-📫 [LinkedIn](https://linkedin.com/in/kornelius-jonathan) · [Email](mailto:Korneliusjonathanmanik@gmail.com) · [Portfolio](https://www.phourto.my.id/) · Discord: `@korneliusj` · Instagram: [@Korneliusj](https://instagram.com/Korneliusj)
+[LinkedIn](https://linkedin.com/in/kornelius-jonathan) · [Email](mailto:Korneliusjonathanmanik@gmail.com) · [Portfolio](https://www.phourto.my.id/) · Discord: `@korneliusj` · Instagram: [@Korneliusj](https://instagram.com/Korneliusj)
 
 ---
 
-## 🚀 Featured Projects
+## Featured Projects
 
 ### [Lentera Worship](https://github.com/Kornelius1/lentera-worship)
 Presentation software for song lyrics, Bible verses, and worship slides, built to make church services run smoother.
@@ -33,7 +33,7 @@ Processed and validated 10,000+ air quality records and evaluated model performa
 
 ---
 
-## 💼 Experience
+## Experience
 
 **Intern, PT Perkebunan Nusantara IV Regional III** (Jan – Feb 2025)
 Built a web dashboard prototype monitoring power meter voltage in real time via an MQTT broker, and verified dashboard values against actual meter readings.
@@ -43,7 +43,7 @@ Developed the café's reservation system end to end, from requirements gathering
 
 ---
 
-## 🛠️ Skills
+## Skills
 
 **Languages**
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat&logo=php&logoColor=white)
@@ -88,7 +88,7 @@ Developed the café's reservation system end to end, from requirements gathering
 
 ---
 
-## 🎓 Education & Certifications
+## Education & Certifications
 
 **Universitas Riau**, Bachelor of Computer Science, Information Systems (2022 – 2026), GPA 3.73/4.00
 
@@ -100,6 +100,6 @@ Developed the café's reservation system end to end, from requirements gathering
 
 ---
 
-## 📚 Currently Learning
+## Currently Learning
 
 Docker · React Bits · Machine Learning · Data Engineering
